@@ -3,7 +3,7 @@
  $\Large\color{#d3e9eb}{\textsf{HEEYYYYYY WELCOME WELCOME!! ᯓ★}}$ 
   <br>
   <br>
-  <img width="100" src="https://komarev.com/ghpvc/?username=goobiethesnoobert&label=NEW HIRES&color=25cad9">
+  <img width="100" src="https://komarev.com/ghpvc/?username=astralauditorium&label=NEW HIRES&color=25cad9">
   <br>
   <br>
   $\color{#00c9db}{\textsf{IM GOOBIE SNOOBERT!!! but you can also call me dued1 (｡•̀ᴗ-)✧}}$
