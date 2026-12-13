@@ -1,17 +1,12 @@
 <p align="center">
-      <img width="700" src="https://files.catbox.moe/zr0tw7.gif" alt="webcore blue border">
-      <br>
-      <br>
-      <img width="100" src="https://komarev.com/ghpvc/?username=astralauditorium&label=NEW HIRES&color=25cad9">
+      <img width="700" src="https://files.catbox.moe/zr0tw7.gif" alt="starry border">
   <br>
-      <br>
-</p>
-<div align=center width=300px>
-<img width="60" src="https://files.catbox.moe/sj3yh1.gif" alt="lavender?" align=left> $\Large\color{#d3e9eb}{\textsf{HEEYYYYYY WELCOME TO THE PIZZERIA!! ᯓ★}}$ 
-      
+ $\Large\color{#d3e9eb}{\textsf{HEEYYYYYY WELCOME WELCOME!! ᯓ★}}$ 
   <br>
   <br>
-  
+  <br>
+  <br>
+  <img width="100" src="https://komarev.com/ghpvc/?username=astralauditorium&label=NEW HIRES&color=25cad9">
   <br>
   <br>
   $\color{#00c9db}{\textsf{IM GOOBIE SNOOBERT!!! but you can also call me dued1 (｡•̀ᴗ-)✧}}$
@@ -39,5 +34,4 @@
   <br>
   $\small\color{#0c97b0}{\textsf{reach me @piperxd on disc for a quicker reply!}}$
   <br>
-  </div>
-
+</p>
