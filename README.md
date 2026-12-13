@@ -33,7 +33,6 @@
    $\small\color{#0c7082}{\textsf{prns page is in links if you need it!!}}$
 <br>
   <br>
-    $\small\color{#d3e9eb}{\textsf{✰.ᐟ}}$
   <br>
   <br>
    $\color{#0c97b0}{\textsf{im dued1 frfr im like actually dued1 im a dued1 kin and elliot is my kid and i despise 007n7 okay}}$
@@ -41,5 +40,7 @@
     $\small\color{#0c7082}{\textsf{(LIKE. DUED1'S AVATAR. FANONIZED AVATAR. NOT THE REAL GUY)}}$
   <br>
   <br>
- <img width="700" src="https://files.catbox.moe/p44732.gif" alt="starry border">
+ <img width="700" src="https://files.catbox.moe/d94bsw.gif" alt="starry border">
+  $\large\color{#0c97b0}{\textsf{decor/gifs!!}}$
+  <br>
 </p>
