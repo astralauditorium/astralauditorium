@@ -40,7 +40,7 @@
     $\small\color{#0c7082}{\textsf{(LIKE. DUED1'S AVATAR. FANONIZED AVATAR. NOT THE REAL GUY)}}$
   <br>
   <br>
- <img width="700" src="https://files.catbox.moe/3yb9bo.gif" alt="starry border">
+ <img width="700" src="https://files.catbox.moe/d94bsw.gif" alt="starry border">
  <br>
   $\large\color{#0c97b0}{\textsf{decor/gifs!!}}$
   <br>
