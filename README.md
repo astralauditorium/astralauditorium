@@ -1,6 +1,9 @@
 <p align="center">
+      <img width="800" src="https://files.catbox.moe/zr0tw7.gif" alt="starry border">
   <br>
  $\Large\color{#d3e9eb}{\textsf{HEEYYYYYY WELCOME WELCOME!! ᯓ★}}$ 
+  <br>
+  <br>
   <br>
   <br>
   <img width="100" src="https://komarev.com/ghpvc/?username=astralauditorium&label=NEW HIRES&color=25cad9">
