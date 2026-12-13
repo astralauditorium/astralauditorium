@@ -41,5 +41,5 @@
     $\small\color{#0c7082}{\textsf{(LIKE. DUED1'S AVATAR. FANONIZED AVATAR. NOT THE REAL GUY)}}$
   <br>
   <br>
-
+ <img width="700" src="https://files.catbox.moe/p44732.gif" alt="starry border">
 </p>
