@@ -1,5 +1,5 @@
 <p align="center">
-      <img width="800" src="https://files.catbox.moe/zr0tw7.gif" alt="starry border">
+      <img width="700" src="https://files.catbox.moe/zr0tw7.gif" alt="starry border">
   <br>
  $\Large\color{#d3e9eb}{\textsf{HEEYYYYYY WELCOME WELCOME!! ᯓ★}}$ 
   <br>
