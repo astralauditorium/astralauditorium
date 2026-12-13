@@ -41,6 +41,7 @@
   <br>
   <br>
  <img width="700" src="https://files.catbox.moe/d94bsw.gif" alt="starry border">
+ <br>
   $\large\color{#0c97b0}{\textsf{decor/gifs!!}}$
   <br>
 </p>
