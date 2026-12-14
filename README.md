@@ -48,5 +48,5 @@
    <img width="15" src="https://files.catbox.moe/j1lgmf.gif" alt="pixel cursor">  $\large\color{#0c97b0}{\textsf{decor/gifs!! }}$  <img width="15" src="https://files.catbox.moe/j1lgmf.gif" alt="pixel cursor"> 
   <br>
   <br>
-   <img width="100" src="https://files.catbox.moe/s9er28.gif" alt="8-ball keychain"> <img width="100" src="https://files.catbox.moe/durz5d.gif" alt="8-ball keychain"> <img width="100" src="https://files.catbox.moe/igxtfw.gif" alt="8-ball keychain">
+   <img width="100" src="https://files.catbox.moe/s9er28.gif" alt="8-ball keychain">  <img width="100" src="https://files.catbox.moe/igxtfw.gif" alt="8-ball keychain"> <img width="100" src="https://files.catbox.moe/ggcnlg.png" alt="8-ball keychain">   <img width="100" src="https://files.catbox.moe/dlbjb1.png" alt="8-ball keychain">  <img width="100" src="https://files.catbox.moe/moajwj.png" alt="8-ball keychain">  <img width="100" src="https://files.catbox.moe/g3ls0m.png" alt="8-ball keychain"> <img width="100" src="https://files.catbox.moe/r9fcgt.png" alt="8-ball keychain"><img width="100" src="https://files.catbox.moe/durz5d.gif" alt="8-ball keychain">
 </p>
